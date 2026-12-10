@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+
+# SQLite runtime database files
+server/data/*.db
+server/data/*.db-*
+
+# Environment & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
